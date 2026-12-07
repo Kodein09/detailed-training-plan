@@ -1,0 +1,20 @@
+{
+  "uid": "sample-dash",
+  "title": "Minor Dashboard for data TestData",
+  "timezone": "browser",
+  "schemaVersion": 39,
+  "version": 1,
+  "refresh": "5s",
+  "panels": [
+    {
+      "id": 1,
+      "type": "timeseries",
+      "title": "Metrics: (Random Walk)",
+      "gridPos": { "x": 0, "y": 0, "w": 24, "h": 9 },
+      "datasource": { "type": "testdata", "uid": "testdata-uid" },
+      "targets": [
+        { "refId": "A", "scenarioId": "random_walk" }
+      ]
+    }
+  ]
+}
